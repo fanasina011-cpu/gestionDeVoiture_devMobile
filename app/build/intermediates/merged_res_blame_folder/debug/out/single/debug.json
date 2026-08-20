@@ -1,0 +1,158 @@
+[
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_car_placeholder.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_car_placeholder.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/layout_row_detail.xml.flat",
+        "source": "com.example.voitureapp-main-43:/layout/row_detail.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.voitureapp-main-43:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/layout_activity_settings.xml.flat",
+        "source": "com.example.voitureapp-main-43:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_check_circle.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/layout_activity_main.xml.flat",
+        "source": "com.example.voitureapp-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_fuel.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_fuel.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_chart.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_chart.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_favorite_filter.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_favorite_filter.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/menu_menu_main.xml.flat",
+        "source": "com.example.voitureapp-main-43:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_sort.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_sort.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_edit.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_speed.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_speed.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/layout_activity_detail_voiture.xml.flat",
+        "source": "com.example.voitureapp-main-43:/layout/activity_detail_voiture.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_close.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_bg_favori_badge.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/bg_favori_badge.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_share.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_star.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_delete.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_back.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_radio_unchecked.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_radio_unchecked.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.voitureapp-main-43:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_warning.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_bg_chip_carburant.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/bg_chip_carburant.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_price.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_price.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_id_card.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_id_card.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_calendar.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_search.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_bg_dashboard_gradient.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/bg_dashboard_gradient.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_add.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/xml_file_paths.xml.flat",
+        "source": "com.example.voitureapp-main-43:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_star_border.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_star_border.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/layout_activity_stats.xml.flat",
+        "source": "com.example.voitureapp-main-43:/layout/activity_stats.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/layout_item_voiture.xml.flat",
+        "source": "com.example.voitureapp-main-43:/layout/item_voiture.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_bg_photo_circle.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/bg_photo_circle.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/layout_activity_add_edit_voiture.xml.flat",
+        "source": "com.example.voitureapp-main-43:/layout/activity_add_edit_voiture.xml"
+    },
+    {
+        "merged": "com.example.voitureapp-merged_res-41:/drawable_ic_palette.xml.flat",
+        "source": "com.example.voitureapp-main-43:/drawable/ic_palette.xml"
+    }
+]

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="marques">
+        <item>Peugeot</item>
+        <item>Renault</item>
+        <item>Citroën</item>
+        <item>Toyota</item>
+        <item>Volkswagen</item>
+        <item>BMW</item>
+        <item>Mercedes</item>
+        <item>Audi</item>
+        <item>Dacia</item>
+        <item>Hyundai</item>
+        <item>Autre</item>
+    </string-array>
+
+    <string-array name="couleurs">
+        <item>Blanc</item>
+        <item>Noir</item>
+        <item>Gris</item>
+        <item>Rouge</item>
+        <item>Bleu</item>
+        <item>Vert</item>
+        <item>Jaune</item>
+        <item>Marron</item>
+    </string-array>
+
+    <string-array name="couleurs_hex">
+        <item>#FFFFFF</item>
+        <item>#212121</item>
+        <item>#9E9E9E</item>
+        <item>#E53935</item>
+        <item>#1E88E5</item>
+        <item>#43A047</item>
+        <item>#FDD835</item>
+        <item>#6D4C41</item>
+    </string-array>
+
+    <string-array name="tris">
+        <item>Nom (A → Z)</item>
+        <item>Plus récentes</item>
+        <item>Prix croissant</item>
+        <item>Prix décroissant</item>
+        <item>Favoris d\'abord</item>
+    </string-array>
+</resources>
